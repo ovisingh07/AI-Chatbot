@@ -7,7 +7,7 @@ const fileCancelButton = document.querySelector("#file-cancel");
 const chatbotToggler = document.querySelector("#chatbot-toggler");
 const closeChatbot = document.querySelector("#close-chatbot");
 
-const API_KEY = "AIzaSyB9OkEKmOFuzzVCFEi4fMvbRGgIVKLH0Ds"; // ADD YOUR GEMINI API_KEY HERE (DON'T SHARE IT WITH ANYONE)
+const API_KEY = "Enter Gemini API"; // ADD YOUR GEMINI API_KEY HERE (DON'T SHARE IT WITH ANYONE)
 const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${API_KEY}`;
 
 const userData = {
